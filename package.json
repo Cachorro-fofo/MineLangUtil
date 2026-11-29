@@ -1,0 +1,16 @@
+{
+  "name": "MinecraftLangUtils",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node src/index.js"
+  },
+  "bin": {
+    "mlu": "./src/index.js"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
